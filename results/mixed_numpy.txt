@@ -1,0 +1,53 @@
+two_input_chain A 2142 systems
+  2026 micro 2|3=0.151570 4|5=0.036847
+  2026 selected 23[0111]=0.277903 45[0001]=0.147233
+  2023 micro 2|3=0.151570 4|5=0.036847
+  2023 selected 23[0111]=0.277903 45[0001]=0.147233
+  input factor 0.29, same group pool and winning supports
+  input factor 0.31, same group pool and winning supports
+two_input_chain B 2142 systems
+  2026 micro 1|2=0.224052 3|4=0.054481 5|6=0.022256
+  2026 selected 12[0001]=0.372149 34[0001]=0.203510 56[0001]=0.097003
+  2023 micro 1|2=0.224052 3|4=0.054481 5|6=0.022256
+  2023 selected 12[0001]=0.372149 34[0001]=0.203510 56[0001]=0.097003
+  input factor 0.29, same group pool and winning supports
+  input factor 0.31, same group pool and winning supports
+two_input_chain both_on 2142 systems
+  2026 micro 2|3=0.166503 4|5=0.036847
+   Tie on system score. Structure Phi: 2|34[0101]=1.796196 3|12[0011]=1.569841
+  2026 selected 2|34[0101]=0.323100 56[0001]=0.097003
+  2023 micro 2|3=0.323100 4|5=0.036847
+  2023 selected 23[0001]=0.540199 45[0001]=0.147233
+six_unit_standard unit1_on 2142 systems
+  2026 micro 2|3=0.025965 4|5=0.024107
+  2026 selected 23[0001]=0.148001 45[0001]=0.148001
+  2023 micro 2|3=0.025965 4|5=0.024107
+  2023 selected 23[0001]=0.189883 45[0001]=0.187658
+six_unit_standard unit1_off 2142 systems
+  2026 micro 1|2=0.029373 3|4=0.025034 5|6=0.023186
+  2026 selected 12[0001]=0.307531 34[0001]=0.148001 56[0001]=0.148001
+  2023 micro 1|2=0.029373 3|4=0.025034 5|6=0.023186
+  2023 selected 12[0001]=0.307531 34[0001]=0.188769 56[0001]=0.186550
+six_unit_low_noise unit1_on 2142 systems
+  2026 micro 2|3=0.001203 4|5=0.000801
+  2026 selected 23[0100]=0.419826 45[0100]=0.419427
+  2023 micro 2|3=0.001203 4|5=0.000801
+  2023 selected 23[0001]=0.438724 45[0001]=0.438301
+six_unit_low_noise unit1_off 1638 systems
+  2026 micro 1|2=0.001798 3|4=0.001002 5|6=0.000601
+  2026 selected 34[0100]=0.421402 56[0100]=0.419227 12[0100]=0.418337
+  2023 micro 1|2=0.001798 3|4=0.001002 5|6=0.000601
+  2023 selected 12[0001]=0.662708 34[0001]=0.438512 56[0001]=0.438090
+eight_unit A 20114 systems
+  2026 micro 2|3=0.025965 4|5|6|7=0.011436
+  2026 selected 567[00000001]=0.222002 34[0001]=0.148001 12[0001]=0.134509
+  2023 micro 2|3=0.025965 4|5|6|7=0.011436
+  2023 selected 567[00000001]=0.282031 34[0001]=0.186550 12[0001]=0.134509
+eight_unit B 20114 systems
+  2026 micro 1|2=0.029373 3|4=0.023186 5|6|7=0.003255
+  2026 selected 12[0001]=0.277305 567[00000001]=0.222002 34[0001]=0.148001
+  2023 micro 1|2=0.029373 3|4=0.023186 5|6|7=0.003255
+  2023 selected 567[00000001]=0.282031 12[0001]=0.277305 34[0001]=0.186550
+PASS. Two-input-chain winners, scores and highest remaining rivals matched where requested.
+The original circuits use more maps here than the supplied family search.
+Their winning supports agree. Individual maps and scores can differ, especially in the low-noise case.

@@ -1,0 +1,14 @@
+Trial A, longest unit 2 updates, up to 3 units: 1254 systems scored, 0 not scored 
+   23 at one update 0.277903. Best remaining rival with a longer update 23@2 0.213089
+   45 at one update 0.147233. Best remaining rival with a longer update 45@2 0.023470
+Trial B, longest unit 2 updates, up to 3 units: 1254 systems scored, 0 not scored 
+   12 at one update 0.372149. Best remaining rival with a longer update 12@2 0.268720
+   34 at one update 0.203510. Best remaining rival with a longer update 34@2 0.030364
+   56 at one update 0.097003. Best remaining rival with a longer update 56@2 0.010789
+Trial A, longest unit 3 updates, up to 2 units: 417 systems scored, 0 not scored 
+   23 at one update 0.277903. Best remaining rival with a longer update 23@3 0.069525
+   45 at one update 0.147233. Best remaining rival with a longer update 45@3 0.004876
+Trial B, longest unit 3 updates, up to 2 units: 417 systems scored, 0 not scored 
+   12 at one update 0.372149. Best remaining rival with a longer update 1@1|23@3 0.083250
+   34 at one update 0.203510. Best remaining rival with a longer update 34@3 0.006723
+   56 at one update 0.097003. Best remaining rival with a longer update 56@3 0.001624

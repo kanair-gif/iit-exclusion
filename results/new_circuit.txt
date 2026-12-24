@@ -1,0 +1,55 @@
+
+two_input_chain, A, IIT 4.0 2026 formula, micro grain (63 systems, macro units 12 23 34 45 56, sets of 3+ units that beat all their parts: none)
+  2|3          phi_s 0.151570  Phi 1.176882  rival 1|2 0.094657 
+  4|5          phi_s 0.036847  Phi 0.328548  rival 5|6 0.022256 
+
+two_input_chain, A, IIT 4.0 2026 formula, selected grain (2142 systems, macro units 12 23 34 45 56, sets of 3+ units that beat all their parts: none)
+  23[0111]     phi_s 0.277903  Phi 0.555806  rival 12[0100] 0.207584 
+  45[0001]     phi_s 0.147233  Phi 0.294466  rival 56[0001] 0.097003 
+
+two_input_chain, B, IIT 4.0 2026 formula, micro grain (63 systems, macro units 12 23 34 45 56, sets of 3+ units that beat all their parts: none)
+  1|2          phi_s 0.224052  Phi 2.014767  rival 2|3 0.151570 
+  3|4          phi_s 0.054481  Phi 0.448578  rival 4|5 0.036847 
+  5|6          phi_s 0.022256  Phi 0.211096  rival  0.000000 
+
+two_input_chain, B, IIT 4.0 2026 formula, selected grain (2142 systems, macro units 12 23 34 45 56, sets of 3+ units that beat all their parts: none)
+  12[0001]     phi_s 0.372149  Phi 0.744299  rival 3|12[0011] 0.323100 
+  34[0001]     phi_s 0.203510  Phi 0.407019  rival 45[0001] 0.147233 
+  56[0001]     phi_s 0.097003  Phi 0.194007  rival 56[0100] 0.052534 
+
+two_input_chain, both_on, IIT 4.0 2026 formula, micro grain (63 systems, macro units 12 23 34 45 56, sets of 3+ units that beat all their parts: 123 234)
+  2|3          phi_s 0.166503  Phi 1.796196  rival 1|2|3 0.155453 
+  4|5          phi_s 0.036847  Phi 0.328548  rival 5|6 0.022256 
+
+two_input_chain, both_on, IIT 4.0 2026 formula, selected grain (2142 systems, macro units 12 23 34 45 56, sets of 3+ units that beat all their parts: 123 234)
+  2|34[0101]   phi_s 0.323100  Phi 1.796196  rival 3|12[0011] 0.323100 tie, Phi 1.796196 against 1.569841
+  56[0001]     phi_s 0.097003  Phi 0.194007  rival 56[0100] 0.052534 
+
+two_input_chain, A, IIT 4.0 2023 formula, micro grain (63 systems, macro units 12 23 34 45 56, sets of 3+ units that beat all their parts: none)
+  2|3          phi_s 0.151570  Phi 1.176882  rival 1|2 0.094657 
+  4|5          phi_s 0.036847  Phi 0.328548  rival 5|6 0.022256 
+
+two_input_chain, A, IIT 4.0 2023 formula, selected grain (2142 systems, macro units 12 23 34 45 56, sets of 3+ units that beat all their parts: none)
+  23[0111]     phi_s 0.277903  Phi 0.555806  rival 12[0100] 0.207584 
+  45[0001]     phi_s 0.147233  Phi 0.294466  rival 56[0001] 0.097003 
+
+two_input_chain, B, IIT 4.0 2023 formula, micro grain (63 systems, macro units 12 23 34 45 56, sets of 3+ units that beat all their parts: none)
+  1|2          phi_s 0.224052  Phi 2.014767  rival 2|3 0.151570 
+  3|4          phi_s 0.054481  Phi 0.448578  rival 4|5 0.036847 
+  5|6          phi_s 0.022256  Phi 0.211096  rival  0.000000 
+
+two_input_chain, B, IIT 4.0 2023 formula, selected grain (2142 systems, macro units 12 23 34 45 56, sets of 3+ units that beat all their parts: none)
+  12[0001]     phi_s 0.372149  Phi 0.744299  rival 3|12[0011] 0.323100 
+  34[0001]     phi_s 0.203510  Phi 0.407019  rival 45[0001] 0.147233 
+  56[0001]     phi_s 0.097003  Phi 0.194007  rival 56[0100] 0.052534 
+
+two_input_chain, both_on, IIT 4.0 2023 formula, micro grain (63 systems, macro units 12 23 34 45 56, sets of 3+ units that beat all their parts: none)
+  2|3          phi_s 0.323100  Phi 1.796196  rival 1|2|3 0.155453 
+  4|5          phi_s 0.036847  Phi 0.328548  rival 5|6 0.022256 
+
+two_input_chain, both_on, IIT 4.0 2023 formula, selected grain (2142 systems, macro units 12 23 34 45 56, sets of 3+ units that beat all their parts: none)
+  23[0001]     phi_s 0.540199  Phi 1.080399  rival 12[0001] 0.409113 
+  45[0001]     phi_s 0.147233  Phi 0.294466  rival 56[0001] 0.097003 
+
+No set of three or more micro units beats every system strictly inside it in A or B, nested units included.
+Checked: A selects 23 and 45, B selects 12, 34 and 56, at both grains and with both formulas.

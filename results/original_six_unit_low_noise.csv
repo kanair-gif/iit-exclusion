@@ -1,0 +1,21 @@
+circuit,state,formula,grain,complex,phi_s,best_overlapping_rival,rival_phi_s,note,Phi,distinctions,systems_scored,admissible_macro_units,sets_of_3_or_more_that_beat_all_their_parts
+six_unit_low_noise,unit1_on,2026,micro,2|3,0.001203,3|4,0.001002,,0.007215,2,63,12 23 34 45 56,none
+six_unit_low_noise,unit1_on,2026,micro,4|5,0.000801,5|6,0.000601,,0.004808,2,63,12 23 34 45 56,none
+six_unit_low_noise,unit1_on,2026,selected,23[0001],0.004813,12[0001],0.004813,"tie, Phi 0.877448 against 0.876813",0.877448,1,1188,12 23 34 45 56,none
+six_unit_low_noise,unit1_on,2026,selected,45[0001],0.004813,56[0001],0.004813,"tie, Phi 0.876602 against 0.876179",0.876602,1,1188,12 23 34 45 56,none
+six_unit_low_noise,unit1_off,2026,micro,1|2,0.001798,,0.000000,,0.737908,2,63,12 34 45 56,none
+six_unit_low_noise,unit1_off,2026,micro,3|4,0.001002,4|5,0.000801,,0.006012,2,63,12 34 45 56,none
+six_unit_low_noise,unit1_off,2026,micro,5|6,0.000601,,0.000000,,0.003605,2,63,12 34 45 56,none
+six_unit_low_noise,unit1_off,2026,selected,12[0001],0.007192,1|2,0.001798,,1.325417,1,908,12 34 45 56,none
+six_unit_low_noise,unit1_off,2026,selected,34[0001],0.004813,45[0001],0.004813,"tie, Phi 0.877025 against 0.876602",0.877025,1,908,12 34 45 56,none
+six_unit_low_noise,unit1_off,2026,selected,56[0001],0.004813,56[0110],0.001195,,0.876179,1,908,12 34 45 56,none
+six_unit_low_noise,unit1_on,2023,micro,2|3,0.001203,3|4,0.001002,,0.007215,2,63,12 23 34 45 56,none
+six_unit_low_noise,unit1_on,2023,micro,4|5,0.000801,5|6,0.000601,,0.004808,2,63,12 23 34 45 56,none
+six_unit_low_noise,unit1_on,2023,selected,23[0001],0.438724,34[0001],0.438512,,0.877448,1,1188,12 23 34 45 56,none
+six_unit_low_noise,unit1_on,2023,selected,45[0001],0.438301,56[0001],0.438090,,0.876602,1,1188,12 23 34 45 56,none
+six_unit_low_noise,unit1_off,2023,micro,1|2,0.001798,,0.000000,,0.737908,2,63,12 34 45 56,none
+six_unit_low_noise,unit1_off,2023,micro,3|4,0.001002,4|5,0.000801,,0.006012,2,63,12 34 45 56,none
+six_unit_low_noise,unit1_off,2023,micro,5|6,0.000601,,0.000000,,0.003605,2,63,12 34 45 56,none
+six_unit_low_noise,unit1_off,2023,selected,12[0001],0.662708,1|2,0.001798,,1.325417,1,908,12 34 45 56,none
+six_unit_low_noise,unit1_off,2023,selected,34[0001],0.438512,45[0001],0.438301,,0.877025,1,908,12 34 45 56,none
+six_unit_low_noise,unit1_off,2023,selected,56[0001],0.438090,56[0111],0.001399,,0.876179,1,908,12 34 45 56,none

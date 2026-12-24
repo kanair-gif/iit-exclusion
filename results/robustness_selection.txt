@@ -1,0 +1,4 @@
+2. +-5%, micro grain: 43 of 48 draws select the published complexes
+2. +-5%, selected grain: 48 of 48 draws select the published complexes
+3. Input 0 factor 0.29: A micro ['23', '45'] selected ['23', '45'], B micro ['12', '34', '56'] selected ['12', '34', '56']
+3. Input 0 factor 0.31: A micro ['23', '45'] selected ['23', '45'], B micro ['12', '34', '56'] selected ['12', '34', '56']

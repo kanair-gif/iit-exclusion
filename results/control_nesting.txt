@@ -1,0 +1,4 @@
+2 with 34 as one unit, 7 mappings of the inner pair: {'NOT_MAXIMAL': 3, 'NOT_INTEGRATED': 3, 'TIED': 1}, highest phi_s 0.323100, its best competitor 0.323100
+4 with 23 as one unit, 7 mappings of the inner pair: {'NOT_MAXIMAL': 3, 'NOT_INTEGRATED': 4}, highest phi_s 0.054481, its best competitor 0.323100
+1 with 23 as one unit, 7 mappings of the inner pair: {'NOT_MAXIMAL': 4, 'NOT_INTEGRATED': 3}, highest phi_s 0.154773, its best competitor 0.323100
+3 with 12 as one unit, 7 mappings of the inner pair: {'NOT_MAXIMAL': 3, 'TIED': 1, 'NOT_INTEGRATED': 3}, highest phi_s 0.323100, its best competitor 0.323100

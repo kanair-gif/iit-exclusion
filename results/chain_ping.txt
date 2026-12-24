@@ -1,0 +1,7 @@
+A, 5->6 = 0. P(6 on at 1) = 27/40, P(5 on at 2) = 846369/1000000 (0.846369)
+B, 5->6 = 0. P(6 on at 1) = 27/40, P(5 on at 2) = 846369/1000000 (0.846369)
+A, 5->6 = 1. P(6 on at 1) = 9/10, P(5 on at 2) = 216513/250000 (0.866052)
+B, 5->6 = 1. P(6 on at 1) = 9/10, P(5 on at 2) = 216513/250000 (0.866052)
+Outgoing edges: 3->2, 3->4, 4->3, 4->5, 5->4, 5->6, 6->5
+PASS. All 128 next-state probabilities agree for each of 128 commands.
+16 commands set all outgoing signals from each unit alike.

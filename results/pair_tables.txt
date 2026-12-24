@@ -1,0 +1,32 @@
+Micro rows: 00 10 01 11. Columns: P(on) in ascending unit order.
+Macro rows: OFF ON. Each entry gives P(AND on).
+
+Pair 34
+  cause A micro (52173/118000,56741/81875) (52173/118000,56741/65500) (4743/5900,56741/81875) (4743/5900,56741/65500)
+  cause A macro 16057646259/38645000000 269122563/386450000
+  cause B micro (230373/1318000,56741/81875) (230373/1318000,56741/65500) (20943/65900,56741/81875) (20943/65900,56741/65500)
+  cause B macro 70903496859/431645000000 1188326763/4316450000
+  effect A=B micro (99/200,92/125) (99/200,23/25) (9/10,92/125) (9/10,23/25)
+  effect A=B macro 12351/25000 207/250
+  A=B micro phi_s 0.054481396
+
+Pair 45
+  cause A=B micro (59823/80000,21177/38000) (59823/80000,1629/1900) (3519/4000,21177/38000) (3519/4000,1629/1900)
+  cause A=B macro 1568780757/3040000000 5732451/7600000
+  effect A=B micro (391/500,117/200) (391/500,9/10) (23/25,117/200) (23/25,9/10)
+  effect A=B macro 56649/100000 207/250
+  A=B micro phi_s 0.036846758
+
+Pair 56
+  cause A=B micro (266193/362000,27/40) (266193/362000,9/10) (29577/36200,27/40) (29577/36200,9/10)
+  cause A=B macro 8251983/14480000 266193/362000
+  effect A=B micro (81/100,27/40) (81/100,9/10) (9/10,27/40) (9/10,9/10)
+  effect A=B macro 2511/4000 81/100
+  A=B micro phi_s 0.022255814
+  Pair-state discrimination, equal priors: 0.591125
+  A=B p=81/100 q=2511/4000 c=40/71 common exterior factor=9859/10860
+  A=B macro phi_s 0.097003366 ibit, with or without the bound
+  Randomise 1->2 at the source, trial A: P(2 on)=0.19305
+  Randomise 1->2 at the source, trial B: P(2 on)=0.64350
+
+PASS. Pair 34 distinguishes equal scores from equal tables.

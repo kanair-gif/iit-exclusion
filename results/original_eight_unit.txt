@@ -1,0 +1,42 @@
+
+eight_unit, A, IIT 4.0 2026 formula, micro grain (127 systems, macro units 12 23 34 567, sets of 3+ units that beat all their parts: 567)
+  2|3          phi_s 0.025965  Phi 0.148196  rival 3|4 0.023186 
+  4|5|6|7      phi_s 0.011436  Phi 0.726629  rival 5|6|7 0.003255 
+
+eight_unit, A, IIT 4.0 2026 formula, selected grain (2120 systems, macro units 12 23 34 567, sets of 3+ units that beat all their parts: 567)
+  567[00000001] phi_s 0.222002  Phi 0.564062  rival 567[00010001] 0.157821 
+  34[0001]     phi_s 0.148001  Phi 0.373101  rival 23[0001] 0.138524 
+  12[0001]     phi_s 0.134509  Phi 0.269018  rival 12[0111] 0.020704 
+
+eight_unit, B, IIT 4.0 2026 formula, micro grain (127 systems, macro units 12 23 34 567, sets of 3+ units that beat all their parts: 567)
+  1|2          phi_s 0.029373  Phi 0.853363  rival 2|3 0.025965 
+  3|4          phi_s 0.023186  Phi 0.195769  rival 4|5|6|7 0.011436 
+  5|6|7        phi_s 0.003255  Phi 0.312000  rival  0.000000 
+
+eight_unit, B, IIT 4.0 2026 formula, selected grain (2120 systems, macro units 12 23 34 567, sets of 3+ units that beat all their parts: 567)
+  12[0001]     phi_s 0.277305  Phi 0.554610  rival 23[0001] 0.138524 
+  567[00000001] phi_s 0.222002  Phi 0.564062  rival 567[00010001] 0.157821 
+  34[0001]     phi_s 0.148001  Phi 0.373101  rival 3|4 0.023186 
+
+eight_unit, A, IIT 4.0 2023 formula, micro grain (127 systems, macro units 12 23 34 567, sets of 3+ units that beat all their parts: 567)
+  2|3          phi_s 0.025965  Phi 0.148196  rival 3|4 0.023186 
+  4|5|6|7      phi_s 0.011436  Phi 0.726629  rival 5|6|7 0.003255 
+
+eight_unit, A, IIT 4.0 2023 formula, selected grain (2120 systems, macro units 12 23 34 567, sets of 3+ units that beat all their parts: 567)
+  567[00000001] phi_s 0.282031  Phi 0.564062  rival 567[00010001] 0.157821 
+  34[0001]     phi_s 0.186550  Phi 0.373101  rival 23[0001] 0.138524 
+  12[0001]     phi_s 0.134509  Phi 0.269018  rival 12[0111] 0.020704 
+
+eight_unit, B, IIT 4.0 2023 formula, micro grain (127 systems, macro units 12 23 34 567, sets of 3+ units that beat all their parts: 567)
+  1|2          phi_s 0.029373  Phi 0.853363  rival 2|3 0.025965 
+  3|4          phi_s 0.023186  Phi 0.195769  rival 4|5|6|7 0.011436 
+  5|6|7        phi_s 0.003255  Phi 0.312000  rival  0.000000 
+
+eight_unit, B, IIT 4.0 2023 formula, selected grain (2120 systems, macro units 12 23 34 567, sets of 3+ units that beat all their parts: 567)
+  567[00000001] phi_s 0.282031  Phi 0.564062  rival 567[00010001] 0.157821 
+  12[0001]     phi_s 0.277305  Phi 0.554610  rival 23[0001] 0.138524 
+  34[0001]     phi_s 0.186550  Phi 0.373101  rival 34[0111] 0.043428 
+
+Eight-unit circuit, 567 as one unit, best of all 127 mappings (phi_s, mapping):
+  A [(0.222002, '11111110'), (0.157821, '11111100'), (0.157821, '11101110')]
+  B [(0.222002, '11111110'), (0.157821, '11111100'), (0.157821, '11101110')]

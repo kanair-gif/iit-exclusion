@@ -1,0 +1,7 @@
+1. A and B: all 128 next-state probabilities agree exactly for each of the 32 shared settings.
+2. From all on: A 0.0065733347, B 0.0065733347. Back to all on next: 0.1952280400 from either.
+3. Unit 5: first differs from the control at update 4 (0.826460315 in A and B, 0.850106259 with both on).
+3. Unit 6: first differs from the control at update 5 (0.860953571 in A and B, 0.866273908 with both on).
+4. Pulse: 6 set to 0 in A: P(5 on) = 0.8100; 6 set to 0 in B: P(5 on) = 0.8100; 6 set to 1 in A: P(5 on) = 0.9000; 6 set to 1 in B: P(5 on) = 0.9000; 5 set to 0 in A: P(6 on) = 0.6750; 5 set to 0 in B: P(6 on) = 0.6750; 5 set to 1 in A: P(6 on) = 0.9000; 5 set to 1 in B: P(6 on) = 0.9000
+5. Input 0 factor 0.29: total variation at most 0.009900, so best single-trial accuracy 0.504950.
+5. Input 0 factor 0.31: total variation at most 0.009900, so best single-trial accuracy 0.504950.

@@ -1,0 +1,10 @@
+1. Smallest ratio at the published values: 1.339 (selected 2026 A 23>12)
+   +-2%, micro grain: 120 of 120 draws keep every ordering
+   +-2%, selected grain: 120 of 120 draws keep every ordering
+   +-2%, both grains: 120 of 120
+   +-5%, micro grain: 104 of 120 draws keep every ordering
+   +-5%, selected grain: 120 of 120 draws keep every ordering
+   +-5%, both grains: 104 of 120
+   +-10%, micro grain: 64 of 120 draws keep every ordering
+   +-10%, selected grain: 112 of 120 draws keep every ordering
+   +-10%, both grains: 63 of 120

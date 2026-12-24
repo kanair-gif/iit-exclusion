@@ -1,0 +1,21 @@
+circuit,state,formula,grain,complex,phi_s,best_overlapping_rival,rival_phi_s,note,Phi,distinctions,systems_scored,admissible_macro_units,sets_of_3_or_more_that_beat_all_their_parts
+six_unit_standard,unit1_on,2026,micro,2|3,0.025965,3|4,0.025034,,0.218496,2,63,12 23 34 45 56,none
+six_unit_standard,unit1_on,2026,micro,4|5,0.024107,5|6,0.023186,,0.203322,2,63,12 23 34 45 56,none
+six_unit_standard,unit1_on,2026,selected,23[0001],0.148001,34[0001],0.148001,"tie, Phi 0.379766 against 0.377538",0.379766,1,1188,12 23 34 45 56,none
+six_unit_standard,unit1_on,2026,selected,45[0001],0.148001,56[0001],0.148001,"tie, Phi 0.375316 against 0.373101",0.375316,1,1188,12 23 34 45 56,none
+six_unit_standard,unit1_off,2026,micro,1|2,0.029373,2|3,0.025965,,0.853363,2,63,12 23 34 45 56,none
+six_unit_standard,unit1_off,2026,micro,3|4,0.025034,4|5,0.024107,,0.210898,2,63,12 23 34 45 56,none
+six_unit_standard,unit1_off,2026,micro,5|6,0.023186,,0.000000,,0.195769,2,63,12 23 34 45 56,none
+six_unit_standard,unit1_off,2026,selected,12[0001],0.307531,23[0001],0.138524,,0.615061,1,1188,12 23 34 45 56,none
+six_unit_standard,unit1_off,2026,selected,34[0001],0.148001,45[0001],0.148001,"tie, Phi 0.377538 against 0.375316",0.377538,1,1188,12 23 34 45 56,none
+six_unit_standard,unit1_off,2026,selected,56[0001],0.148001,5|6,0.023186,,0.373101,1,1188,12 23 34 45 56,none
+six_unit_standard,unit1_on,2023,micro,2|3,0.025965,3|4,0.025034,,0.218496,2,63,12 23 34 45 56,none
+six_unit_standard,unit1_on,2023,micro,4|5,0.024107,5|6,0.023186,,0.203322,2,63,12 23 34 45 56,none
+six_unit_standard,unit1_on,2023,selected,23[0001],0.189883,34[0001],0.188769,,0.379766,1,1188,12 23 34 45 56,none
+six_unit_standard,unit1_on,2023,selected,45[0001],0.187658,56[0001],0.186550,,0.375316,1,1188,12 23 34 45 56,none
+six_unit_standard,unit1_off,2023,micro,1|2,0.029373,2|3,0.025965,,0.853363,2,63,12 23 34 45 56,none
+six_unit_standard,unit1_off,2023,micro,3|4,0.025034,4|5,0.024107,,0.210898,2,63,12 23 34 45 56,none
+six_unit_standard,unit1_off,2023,micro,5|6,0.023186,,0.000000,,0.195769,2,63,12 23 34 45 56,none
+six_unit_standard,unit1_off,2023,selected,12[0001],0.307531,23[0001],0.138524,,0.615061,1,1188,12 23 34 45 56,none
+six_unit_standard,unit1_off,2023,selected,34[0001],0.188769,45[0001],0.187658,,0.377538,1,1188,12 23 34 45 56,none
+six_unit_standard,unit1_off,2023,selected,56[0001],0.186550,56[0111],0.040521,,0.373101,1,1188,12 23 34 45 56,none
